@@ -1,6 +1,6 @@
 [project]
 name = "exosphere-cli"
-version = "3.0.4"
+version = "3.0.5.dev0"
 description = "CLI/TUI driven patch reporting for remote Unix-like systems."
 readme = "README.md"
 authors = [
@@ -38,7 +38,7 @@ dependencies = [
     "packaging>=24.0",
     "rich>=14.1.0",
     "cyclopts>=4.16.1,<6.0.0",
-    "filelock>=3.29.4",
+    "filelock>=4.3.0",
     "pydantic>=2.12; python_version < '3.15'",
     "pydantic>=2.14; python_version >= '3.15'",
 ]

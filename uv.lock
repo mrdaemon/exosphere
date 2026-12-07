@@ -702,7 +702,7 @@ wheels = [
 
 [[package]]
 name = "exosphere-cli"
-version = "3.0.4"
+version = "3.0.5.dev0"
 source = { editable = "." }
 dependencies = [
     { name = "cyclopts" },
@@ -745,7 +745,7 @@ dev = [
 requires-dist = [
     { name = "cyclopts", specifier = ">=4.16.1,<6.0.0" },
     { name = "fabric", specifier = ">=3.2.2" },
-    { name = "filelock", specifier = ">=3.29.4" },
+    { name = "filelock", specifier = ">=4.3.0" },
     { name = "jinja2", specifier = ">=3.1.6" },
     { name = "packaging", specifier = ">=24.0" },
     { name = "platformdirs", specifier = ">=4.3.8" },
